@@ -55,7 +55,7 @@ Veja mais sobre na wiki [Definição de Pronto]().
 
 ## Template de issue
 ```md
-> Antes de escrever a user story verificar a wiki [Como escrever as histórias de usuário](). Apagar este bloco antes de salvar a issue
+> Antes de escrever a user story verificar a wiki [Como escrever as histórias de usuário](https://github.com/ifspcodelab/ifspcodelab-app-bot/wiki/Como-escrever-as-hist%C3%B3rias-de-usu%C3%A1rio). Apagar este bloco antes de salvar a issue
 
 Como um **perfil (quem)** eu quero **algo (o quê)** para **me beneficiar (por quê)**
 
